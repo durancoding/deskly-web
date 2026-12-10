@@ -7,8 +7,8 @@
 Bu proje, **Yapay Zeka Destekli Web Geliştirme** proje yönergesi kapsamında modern frontend teknolojileri ve üretken yapay zeka araçları birleştirilerek geliştirilmiştir.
 
 ## Canlı Önizleme ve Ekran Görüntüsü
-- **Canlı Demo (Netlify):** `[Netlify Linkinizi Buraya Ekleyin]`
-- **GitHub Deposu:** `[GitHub Repo Linkinizi Buraya Ekleyin]`
+- **Canlı Demo (Netlify):** `[https://deskly-web.netlify.app/](https://deskly-web.netlify.app/)`
+- **GitHub Deposu:** `[https://github.com/durancoding/deskly-web](https://github.com/durancoding/deskly-web)`
 
 ![deskly. Uygulama Ekran Görüntüsü](./screenshot.png)
 
@@ -19,7 +19,7 @@ Bu proje, **Yapay Zeka Destekli Web Geliştirme** proje yönergesi kapsamında m
 - **Odak Blogu Okuma Modalı:** *"Küçük Çalışma Masası Düzenleme: 5 Pratik Öneri"* rehber yazısının tam metninin okunabildiği modüler okuma penceresi[cite: 2].
 
 ## Kullanılan Teknolojiler
-- **Frontend Çatısı:** React 18 + Vite[cite: 1]
+- **Frontend Çatısı:** React 19 + Vite[cite: 1]
 - **Stil ve Tasarım Sistemi:** Tailwind CSS (Özel marka renk tokenları: Forest Green `#263B35`, Sage Green `#A8B8A0`, Warm Beige `#F3EFE6`, Charcoal `#343434`)[cite: 1, 2]
 - **Veri Kalıcılığı:** Tarayıcı `LocalStorage` API[cite: 1]
 - **Tipografi & İkonografi:** Google Fonts (`Poppins` & `Inter`) ve Material Symbols[cite: 2]
