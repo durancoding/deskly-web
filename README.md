@@ -7,8 +7,8 @@
 Bu proje, **Yapay Zeka Destekli Web Geliştirme** proje yönergesi kapsamında modern frontend teknolojileri ve üretken yapay zeka araçları birleştirilerek geliştirilmiştir.
 
 ## Canlı Önizleme ve Ekran Görüntüsü
-- **Canlı Demo (Netlify):** `[https://deskly-web.netlify.app/](https://deskly-web.netlify.app/)`
-- **GitHub Deposu:** `[https://github.com/durancoding/deskly-web](https://github.com/durancoding/deskly-web)`
+- **Canlı Demo (Netlify):** https://deskly-web.netlify.app/
+- **GitHub Deposu:** https://github.com/durancoding/deskly-web
 
 ![deskly. Uygulama Ekran Görüntüsü](./screenshot.png)
 
